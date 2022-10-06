@@ -1,0 +1,1 @@
+https://www.geeksforgeeks.org/java-singleton-design-pattern-practices-examples/?ref=lbp
