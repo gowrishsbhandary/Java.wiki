@@ -1,0 +1,1 @@
+https://www.geeksforgeeks.org/create-immutable-class-java/#:~:text=Immutable%20class%20in%20java%20means,and%20String%20class%20is%20immutable.
